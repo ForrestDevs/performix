@@ -128,15 +128,15 @@ export default function HomePage() {
       <JsonLdScript data={organizationJsonLd} />
       <JsonLdScript data={faqJsonLd} />
 
-      <section className="relative overflow-hidden bg-gradient-to-b from-gray-50 to-white py-20 sm:py-32">
+      <section className="relative overflow-hidden bg-gradient-to-b from-gray-50 to-white pt-12 pb-14 sm:py-32">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-80 h-80 bg-[#0891B2]/5 rounded-full blur-3xl animate-pulse"></div>
           <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-[#8B5CF6]/5 rounded-full blur-3xl animate-pulse delay-1000"></div>
         </div>
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6 sm:space-y-8 animate-fade-in-up">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+            <div className="space-y-4 sm:space-y-8 animate-fade-in-up">
               <div className="space-y-4">
                 <Badge className="bg-[#8B5CF6]/10 text-[#8B5CF6] hover:bg-[#8B5CF6]/20 animate-bounce-subtle">
                   Elite Mentorship Platform
@@ -157,7 +157,7 @@ export default function HomePage() {
                   href="/game-plan"
                   className={cn(
                     buttonVariants({ size: 'lg' }),
-                    'h-auto min-h-12 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-4 py-3 text-base hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl sm:min-h-16 sm:px-10 sm:py-5 sm:text-xl xl:min-h-[4.5rem] xl:px-14 xl:py-6 xl:text-2xl',
+                    'h-auto min-h-11 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-3.5 py-2 text-base hover:scale-105 transition-all duration-300 shadow-sm sm:min-h-16 sm:px-10 sm:py-5 sm:text-xl sm:shadow-lg sm:hover:shadow-xl xl:min-h-[4.5rem] xl:px-14 xl:py-6 xl:text-2xl',
                   )}
                 >
                   {gamePlanCtaLabel}
