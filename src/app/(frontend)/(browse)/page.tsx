@@ -136,7 +136,7 @@ export default function HomePage() {
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-8 animate-fade-in-up">
+            <div className="space-y-6 sm:space-y-8 animate-fade-in-up">
               <div className="space-y-4">
                 <Badge className="bg-[#8B5CF6]/10 text-[#8B5CF6] hover:bg-[#8B5CF6]/20 animate-bounce-subtle">
                   Elite Mentorship Platform
@@ -157,11 +157,11 @@ export default function HomePage() {
                   href="/game-plan"
                   className={cn(
                     buttonVariants({ size: 'lg' }),
-                    'h-auto min-h-16 w-full sm:w-auto bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-10 py-5 text-xl hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl xl:min-h-[4.5rem] xl:px-14 xl:py-6 xl:text-2xl',
+                    'h-auto min-h-12 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-4 py-3 text-base hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl sm:min-h-16 sm:px-10 sm:py-5 sm:text-xl xl:min-h-[4.5rem] xl:px-14 xl:py-6 xl:text-2xl',
                   )}
                 >
                   {gamePlanCtaLabel}
-                  <ArrowRight className="ml-2 h-5 w-5 xl:h-6 xl:w-6" />
+                  <ArrowRight className="h-5 w-5 sm:ml-2 xl:h-6 xl:w-6" />
                 </Link>
               </div>
               <div className="flex items-center space-x-6 text-sm text-gray-500">
