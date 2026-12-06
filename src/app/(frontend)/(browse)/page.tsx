@@ -157,11 +157,10 @@ export default function HomePage() {
                   href="/game-plan"
                   className={cn(
                     buttonVariants({ size: 'lg' }),
-                    'h-auto min-h-11 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-3.5 py-2 text-base hover:scale-105 transition-all duration-300 shadow-sm sm:min-h-16 sm:px-10 sm:py-5 sm:text-xl sm:shadow-lg sm:hover:shadow-xl xl:min-h-[4.5rem] xl:px-14 xl:py-6 xl:text-2xl',
+                    'h-auto min-h-11 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-2.5 py-2 text-base hover:scale-105 transition-all duration-300 shadow-sm sm:min-h-16 sm:px-4 sm:py-5 sm:text-xl sm:shadow-lg sm:hover:shadow-xl xl:min-h-[4.5rem] xl:py-6 xl:text-2xl',
                   )}
                 >
                   {gamePlanCtaLabel}
-                  <ArrowRight className="h-5 w-5 sm:ml-2 xl:h-6 xl:w-6" />
                 </Link>
               </div>
               <div className="flex items-center space-x-6 text-sm text-gray-500">
