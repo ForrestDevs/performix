@@ -15,10 +15,23 @@ import { JsonLdScript } from '@/lib/seo/jsonld'
 import { cn } from '@/lib/utilities/ui'
 import { ArrowRight, CheckCircle, TrendingUp } from 'lucide-react'
 import type { Metadata } from 'next'
-
-const gamePlanCtaLabel = 'Apply for Free 1-on-1 Session'
 import Image from 'next/image'
 import Link from 'next/link'
+
+function GamePlanCta() {
+  return (
+    <Link
+      href="/game-plan"
+      className={cn(
+        buttonVariants({ size: 'lg' }),
+        'bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-8 py-4 text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl lg:px-12 lg:py-5 lg:text-xl',
+      )}
+    >
+      Apply for Free 1-on-1 Session
+      <ArrowRight className="ml-2 h-5 w-5 lg:h-6 lg:w-6" />
+    </Link>
+  )
+}
 
 export const metadata: Metadata = {
   title: 'Hockey Development System',
@@ -153,15 +166,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="flex">
-                <Link
-                  href="/game-plan"
-                  className={cn(
-                    buttonVariants({ size: 'lg' }),
-                    'h-auto min-h-11 max-w-full bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-2.5 py-2 text-base hover:scale-105 transition-all duration-300 shadow-sm sm:min-h-16 sm:px-4 sm:py-5 sm:text-xl sm:shadow-lg sm:hover:shadow-xl xl:min-h-[4.5rem] xl:py-6 xl:text-2xl',
-                  )}
-                >
-                  {gamePlanCtaLabel}
-                </Link>
+                <GamePlanCta />
               </div>
               <div className="flex items-center space-x-6 text-sm text-gray-500">
                 <div className="flex items-center space-x-2 hover:text-[#0891B2] transition-colors duration-200">
@@ -214,16 +219,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex justify-center mt-10">
-            <Link
-              href="/game-plan"
-              className={cn(
-                buttonVariants({ size: 'lg' }),
-                'bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-8 py-4 text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl lg:px-12 lg:py-5 lg:text-xl',
-              )}
-            >
-              {gamePlanCtaLabel}
-              <ArrowRight className="ml-2 h-5 w-5 lg:h-6 lg:w-6" />
-            </Link>
+            <GamePlanCta />
           </div>
         </div>
       </section>
@@ -245,16 +241,7 @@ export default function HomePage() {
               Join hundreds of players already working with elite mentors to achieve their D1 dreams
             </p>
             <div className="max-w-md mx-auto">
-              <Link
-                href="/game-plan"
-                className={cn(
-                  buttonVariants({ size: 'lg' }),
-                  'bg-[#0891B2] hover:bg-[#0E7490] text-white whitespace-normal text-center leading-tight px-8 py-4 text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl lg:px-12 lg:py-5 lg:text-xl',
-                )}
-              >
-                {gamePlanCtaLabel}
-                <ArrowRight className="ml-2 h-5 w-5 lg:h-6 lg:w-6" />
-              </Link>
+              <GamePlanCta />
             </div>
           </div>
         </div>
