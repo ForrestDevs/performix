@@ -3,20 +3,17 @@ import { getParentReviews } from '@/lib/data/testimonials'
 import { Quote } from 'lucide-react'
 import { Suspense } from 'react'
 
-export async function Testimonials() {
+export async function Testimonials({ headline }: { headline: string }) {
   const parentReviews = await getParentReviews()
 
   return (
     <section className="w-full px-4 pb-10 md:pb-14">
-      <div className="mx-auto text-center mb-10">
-        <h2 className="text-3xl md:text-4xl font-extrabold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-[#0891B2] to-[#8B5CF6]">
-          What Parents and Players Are Saying
-        </h2>
-        <p className="text-base md:text-lg text-muted-foreground mx-auto max-w-xl">
-          Real stories from parents and players who used our system to unlock their development.
-        </p>
-      </div>
       <div className="max-w-5xl mx-auto">
+        <h1 className="mb-5 sm:mb-8 text-balance text-center text-3xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight font-['Space_Grotesk']">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0891B2] to-[#8B5CF6]">
+            {headline}
+          </span>
+        </h1>
         <div className="w-full bg-black/90 rounded-xl overflow-hidden aspect-video flex items-center justify-center shadow-lg border border-border">
           <iframe
             src="https://www.loom.com/embed/586f428ec155466789274030e10673a3"
