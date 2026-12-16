@@ -1,6 +1,6 @@
 import { PerformixLogoClear } from '@/components/logo'
 import Link from 'next/link'
-import { MobileMenu } from './mobile-menu'
+import { navigationLinks } from './navigation-links'
 
 export default function HeaderSkeleton() {
   return (
@@ -13,18 +13,15 @@ export default function HeaderSkeleton() {
             </Link>
           </div>
           <nav className="hidden lg:flex items-center space-x-8">
-            <Link href="/mentors" className="text-gray-600 hover:text-[#0891B2] transition-colors">
-              Mentors
-            </Link>
-            <Link
-              href="/resources"
-              className="text-gray-600 hover:text-[#0891B2] transition-colors"
-            >
-              Resources
-            </Link>
-            <Link href="/plans" className="text-gray-600 hover:text-[#0891B2] transition-colors">
-              Plans
-            </Link>
+            {navigationLinks.map(({ href, label }) => (
+              <Link
+                key={href}
+                href={href}
+                className="text-gray-600 hover:text-[#0891B2] transition-colors"
+              >
+                {label}
+              </Link>
+            ))}
           </nav>
         </div>
       </div>

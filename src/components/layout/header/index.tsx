@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { MobileMenu, MobileMenuButton } from './mobile-menu'
 import { MobileMenuProvider } from './context'
 import { AuthButtons } from './auth-buttons'
+import { navigationLinks } from './navigation-links'
 
 export default async function Header() {
   return (
@@ -20,33 +21,15 @@ export default async function Header() {
               <MobileMenuButton />
             </div>
             <nav className="hidden lg:flex items-center space-x-8">
-              <Link
-                href="/mentors"
-                className="text-gray-600 hover:text-[#0891B2] transition-colors"
-              >
-                Mentors
-              </Link>
-              <Link
-                href="/resources"
-                className="text-gray-600 hover:text-[#0891B2] transition-colors"
-              >
-                Resources
-              </Link>
-              <Link href="/lab" className="text-gray-600 hover:text-[#0891B2] transition-colors">
-                Lab
-              </Link>
-              <Link href="/team" className="text-gray-600 hover:text-[#0891B2] transition-colors">
-                Team
-              </Link>
-              <Link href="/plans" className="text-gray-600 hover:text-[#0891B2] transition-colors">
-                Plans
-              </Link>
-              <Link
-                href="/reviews"
-                className="text-gray-600 hover:text-[#0891B2] transition-colors"
-              >
-                Reviews
-              </Link>
+              {navigationLinks.map(({ href, label }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className="text-gray-600 hover:text-[#0891B2] transition-colors"
+                >
+                  {label}
+                </Link>
+              ))}
               <AuthButtons />
             </nav>
           </div>

@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { useMobileMenu } from './context'
 import { AuthButtons } from './auth-buttons'
 import { type MouseEvent } from 'react'
+import { navigationLinks } from './navigation-links'
 
 export function MobileMenu() {
   const { isOpen, setIsOpen } = useMobileMenu()
@@ -17,48 +18,16 @@ export function MobileMenu() {
     >
       <div className="mx-auto px-4 py-6 space-y-1">
         <nav className="space-y-2" role="navigation" aria-label="Mobile navigation">
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/mentors"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            Mentors
-          </Link>
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/resources"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            Resources
-          </Link>
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/lab"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            The Lab
-          </Link>
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/team"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            The Team
-          </Link>
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/plans"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            Plans
-          </Link>
-          <Link
-            onClick={() => setIsOpen(false)}
-            href="/reviews"
-            className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
-          >
-            Reviews
-          </Link>
+          {navigationLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              onClick={() => setIsOpen(false)}
+              href={href}
+              className="flex items-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-[#0891B2] hover:bg-gray-50 transition-all duration-200 active:bg-gray-100"
+            >
+              {label}
+            </Link>
+          ))}
         </nav>
 
         <div className="my-6 border-t border-gray-200" />
